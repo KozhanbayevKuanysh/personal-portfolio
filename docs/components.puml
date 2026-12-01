@@ -1,0 +1,22 @@
+@startuml
+actor Visitor
+node "InfinityFree HTTPS host" as Host
+package "Visitor browser" {
+ component "HTML page" as HTML
+ component "CSS stylesheet" as CSS
+ component "UI controller" as UI
+ component "Translation dictionary" as Dict
+ database "localStorage" as Store
+}
+component "Email client" as Mail
+Visitor --> HTML
+Host --> HTML : serve static files
+Host --> CSS
+Host --> UI
+Host --> Dict
+HTML --> CSS
+HTML --> UI
+UI --> Dict
+UI --> Store : language only
+HTML --> Mail : mailto
+@enduml

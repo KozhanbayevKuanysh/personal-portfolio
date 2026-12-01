@@ -1,0 +1,14 @@
+@startuml
+actor Visitor
+participant Page
+participant Controller
+participant Dictionary
+database "Browser localStorage" as Storage
+Visitor -> Page: Select EN / KK / RU
+Page -> Controller: Change language
+Controller -> Dictionary: Get translations
+Dictionary --> Controller: Localized strings
+Controller -> Page: Update text, lang and metadata
+Controller -> Storage: Save language (best effort)
+Page --> Visitor: Same section, translated
+@enduml
