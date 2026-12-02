@@ -1,0 +1,128 @@
+[
+  [
+    "ST01",
+    "JavaScript syntax",
+    "PASS",
+    "Node --check on both scripts"
+  ],
+  [
+    "ST02",
+    "Translation coverage",
+    "PASS",
+    "69 used keys; dictionaries {'en': 69, 'kk': 69, 'ru': 69}"
+  ],
+  [
+    "ST03",
+    "Internal link targets",
+    "PASS",
+    "All fragment links resolve to IDs"
+  ],
+  [
+    "ST04",
+    "Local assets",
+    "PASS",
+    "CSS and both JS files exist"
+  ],
+  [
+    "ST05",
+    "Academic content",
+    "PASS",
+    "6 subjects, 4 coursework projects + website"
+  ],
+  [
+    "ST06",
+    "Contact and privacy",
+    "PASS",
+    "Correct mailto and privacy text; not email-client execution"
+  ],
+  [
+    "ST07",
+    "Language and metadata wiring",
+    "PASS",
+    "UTF-8, default en, runtime metadata assignments"
+  ],
+  [
+    "ST08",
+    "Landmarks and dialog labels",
+    "PASS",
+    "One h1; skip target focusable; named dialog"
+  ],
+  [
+    "ST09",
+    "Reduced motion",
+    "PASS",
+    "Reduced-motion CSS and finite cursor blink"
+  ],
+  [
+    "ST10",
+    "Storage failure fallback",
+    "PASS",
+    "Read/write exceptions caught; code inspection"
+  ],
+  [
+    "ST11",
+    "No external dependencies or data submission",
+    "PASS",
+    "Local files only; dialog close form only; no fetch/eval"
+  ],
+  [
+    "ST12",
+    "Privacy and secret scan",
+    "PASS",
+    "No obvious credential patterns in runtime files (limited scan)"
+  ],
+  [
+    "ST13",
+    "Core text contrast",
+    "PASS",
+    "{'f1f5f9/101620': 16.56, 'f1f5f9/192330': 14.47, 'b6c3d3/101620': 10.14, 'b6c3d3/192330': 8.86, '5eead4/101620': 12.26, '5eead4/192330': 10.72}"
+  ],
+  [
+    "BR-kk",
+    "Language switch in isolated Chromium DOM",
+    "PASS",
+    "kk content, lang, title and description"
+  ],
+  [
+    "BR-ru",
+    "Language switch in isolated Chromium DOM",
+    "PASS",
+    "ru content, lang, title and description"
+  ],
+  [
+    "BR-en",
+    "Language switch in isolated Chromium DOM",
+    "PASS",
+    "en content, lang, title and description"
+  ],
+  [
+    "BR-360",
+    "No document horizontal overflow",
+    "PASS",
+    "360px"
+  ],
+  [
+    "BR-1280",
+    "No document horizontal overflow",
+    "PASS",
+    "1280px"
+  ],
+  [
+    "BR-dialog",
+    "Dialog opens and closes",
+    "PASS",
+    "Footer button opened dialog"
+  ],
+  [
+    "BR-close",
+    "Dialog closes",
+    "PASS",
+    "Close button"
+  ],
+  [
+    "BR-error",
+    "No JS runtime errors",
+    "PASS",
+    "[]"
+  ]
+]

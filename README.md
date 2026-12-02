@@ -19,3 +19,6 @@ Student-supplied profile content; AI-assisted original implementation. No extern
 
 ## v0.2 enhancement
 Student feedback: all three languages worked in local v0.1 review; year counter should read 3 instead of 03; layout felt empty. Added profile terminal, statistics, education timeline, original inline hobby illustrations, subject and project badges, active navigation and a keyboard-accessible achievement dialog (five logo clicks or footer button). No external images or dependencies. Browser verification of v0.2 remains pending.
+
+## Quality revision v0.4
+The design remains unchanged. See docs/quality-review.md and docs/quality-results.json for the accessibility corrections and scoped test evidence. Independent-person and hosted-site tests are still pending.

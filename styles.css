@@ -5,3 +5,6 @@ body{background:radial-gradient(ellipse at 85% 0%,#17383b 0,transparent 36rem),l
 
 /* v0.3: persistent navigation and dynamic anchor clearance */
 :root{--header-height:80px}header{position:sticky;top:0;z-index:10;background:var(--bg);box-shadow:0 4px 18px #0003}html{scroll-padding-top:calc(var(--header-height) + 12px)}.section{scroll-margin-top:0}.skip{position:fixed;z-index:20}.bar nav{min-width:0}@media(max-width:760px){.bar nav{flex-wrap:nowrap;overflow-x:auto;padding:.25rem 0 .5rem;scrollbar-width:thin;gap:1rem}.bar nav a{white-space:nowrap;flex-shrink:0;padding:.35rem .2rem}.bar{padding:.65rem 1rem}}
+
+/* Quality review: keep decorative motion finite and skip target visible. */
+.cursor{animation-iteration-count:3}main:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
