@@ -28,11 +28,16 @@ document.querySelector('.logo').addEventListener('click', () => {
   if (++logoClicks === 5) { logoClicks = 0; showAchievement(); }
 });
 document.querySelector('#surprise').addEventListener('click', showAchievement);
+const header = document.querySelector('header');
+function syncHeaderHeight() {
+  document.documentElement.style.setProperty('--header-height', `${header.offsetHeight}px`);
+  highlightSection();
+}
 const sectionLinks = [...document.querySelectorAll('nav a')];
 function highlightSection() {
   let current = 'home';
   document.querySelectorAll('main section').forEach(section => {
-    if (section.getBoundingClientRect().top <= 140) current = section.id;
+    if (section.getBoundingClientRect().top <= header.getBoundingClientRect().bottom + 24) current = section.id;
   });
   sectionLinks.forEach(link => {
     if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
@@ -41,3 +46,7 @@ function highlightSection() {
 }
 window.addEventListener('scroll', highlightSection, {passive:true});
 highlightSection();
+
+if ('ResizeObserver' in window) new ResizeObserver(syncHeaderHeight).observe(header);
+window.addEventListener('resize', syncHeaderHeight);
+syncHeaderHeight();
