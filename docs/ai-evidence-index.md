@@ -11,7 +11,7 @@ Project: Software Engineering TSIS #01. AI tool: ChatGPT, GPT-6.2 (as identified
 | E05 | Screenshot and PowerShell log beginning “PS C:\\Users\\kkozh\\Downloads\\TSIS_Website_v0.1> git clone” | Debugging: nested repository, correct original history restored | User confirmed push; screenshot shows two commits and one tag. Avoid disclosing unnecessary local paths/account details in public copy. |
 | E06 | “Maybe we should keep the upper even if we go down.” | Refactoring/design refinement: sticky navigation, clean headings, EN/KZ/RU | Student requested the changes; v0.3 source implements them; student elected to proceed to quality. |
 | E07 | “Yeah let's move on” | Testing and quality: v0.4 accessibility corrections | 13 static + 8 isolated browser tests passed; student subsequently reported 5 manual checks passed. |
-| E08 | “Final local testing:” | Formal agentic review: v0.5 Contact highlighting fix, report, decision log | 25 automated checks passed; student review of new fix and rejection rationale pending. |
+| E08 | “Final local testing:” | Formal agentic review: v0.5 Contact highlighting fix, report, decision log | 25 automated checks passed; student review of new fix pending; rejection rationale confirmed: privacy and cleaner design. |
 
 ## Final PDF assembly
 1. Include this index (or copy it into the evidence cover page).

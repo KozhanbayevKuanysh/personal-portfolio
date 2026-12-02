@@ -16,6 +16,6 @@ A01 Accepted: AI proposed developer terminal and four statistics; student select
 A02 Accepted: AI proposed educational timeline and subject icons; student selected combined improvements; v0.2 and student-reported checks.
 A03 Accepted: AI proposed visual hobbies and gaming-inspired achievement; student selected combined improvements; v0.2 and student-reported checks.
 C01 Corrected: original AI selector used КАЗ/РУС; student requested KZ/RU. The implemented visible KZ/RU labels retain kk and ru internally. Reason: student preferred the cleaner appearance; technical language code remains correct.
-R02 Rejected original proposal: AI offered stylized initials as the default profile image; student selected no profile image. The implemented hero contains no portrait or avatar. Student rationale still needs confirmation; do not invent it.
+R02 Rejected original proposal: AI offered stylized initials as the default profile image; student selected no profile image. The implemented hero contains no portrait or avatar. Student confirmed both privacy and a cleaner design as the reasons.
 
-Student must verify important findings and confirm the rejection rationale. Preserve complete actual prompts and responses from chat; the evidence index is not a substitute. Teacher approval pending.
+Student must verify important findings; rejection rationale is confirmed. Preserve complete actual prompts and responses from chat; the evidence index is not a substitute. Teacher approval pending.
