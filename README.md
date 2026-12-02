@@ -22,3 +22,6 @@ Student feedback: all three languages worked in local v0.1 review; year counter 
 
 ## Quality revision v0.4
 The design remains unchanged. See docs/quality-review.md and docs/quality-results.json for the accessibility corrections and scoped test evidence. Independent-person and hosted-site tests are still pending.
+
+### v0.5 review candidate
+T7 review fixes active Contact navigation at the bottom of the page and adds regression checks at 320px in all three languages. See `docs/agentic-review.md` and `docs/quality-results.json`. Local student retest and deployment evidence remain pending.

@@ -37,6 +37,11 @@ try:
   for width in [360,1280]:
    page.set_viewport_size({'width':width,'height':800});page.wait_for_timeout(100); check('BR-'+str(width),'No document horizontal overflow',page.evaluate('document.documentElement.scrollWidth <= innerWidth'),str(width)+'px')
   page.locator('#surprise').click();check('BR-dialog','Dialog opens and closes',page.locator('dialog').evaluate('(d)=>d.open'),'Footer button opened dialog');page.locator('dialog button').click();check('BR-close','Dialog closes',not page.locator('dialog').evaluate('(d)=>d.open'),'Close button')
+  page.locator('nav a[href="#contact"]').click();page.wait_for_timeout(100)
+  check('BR-contact-active','Contact anchor and active state agree',page.locator('nav a[aria-current=location]').get_attribute('href')=='#contact','At page bottom Contact is highlighted')
+  for lang in ['en','kk','ru']:
+   page.locator(f'button[data-lang={lang}]').click();page.set_viewport_size({'width':320,'height':800});page.wait_for_timeout(100)
+   check('BR-320-'+lang,'No document overflow at 320px',page.evaluate('document.documentElement.scrollWidth <= innerWidth'),lang)
   check('BR-error','No JS runtime errors',not errs,str(errs));b.close()
 except Exception as e:
  results.append(['BR','Browser execution','BLOCKED',str(e)[:300]]);print('BR blocked',str(e)[:300])

@@ -120,6 +120,30 @@
     "Close button"
   ],
   [
+    "BR-contact-active",
+    "Contact anchor and active state agree",
+    "PASS",
+    "At page bottom Contact is highlighted"
+  ],
+  [
+    "BR-320-en",
+    "No document overflow at 320px",
+    "PASS",
+    "en"
+  ],
+  [
+    "BR-320-kk",
+    "No document overflow at 320px",
+    "PASS",
+    "kk"
+  ],
+  [
+    "BR-320-ru",
+    "No document overflow at 320px",
+    "PASS",
+    "ru"
+  ],
+  [
     "BR-error",
     "No JS runtime errors",
     "PASS",

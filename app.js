@@ -39,6 +39,9 @@ function highlightSection() {
   document.querySelectorAll('main section').forEach(section => {
     if (section.getBoundingClientRect().top <= header.getBoundingClientRect().bottom + 24) current = section.id;
   });
+  // At the bottom, the last section may not reach the sticky header.
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  if (maxScroll > 0 && window.scrollY >= maxScroll - 2) current = 'contact';
   sectionLinks.forEach(link => {
     if (link.hash === '#' + current) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
