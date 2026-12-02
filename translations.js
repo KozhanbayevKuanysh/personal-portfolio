@@ -56,7 +56,19 @@ const translations = {
     "emailintro": "For academic questions, contact me by university email.",
     "privacy": "Privacy",
     "privacyd": "This website does not collect personal information through forms or analytics. Only the selected language is stored in your browser. The hosting provider may process technical request data. Email opens your own mail application.",
-    "footer": "Student portfolio · Software Engineering TSIS"
+    "footer": "Student portfolio · Software Engineering TSIS",
+    "terminal": "Profile terminal",
+    "status": "Exploring IT",
+    "courses": "Courses listed",
+    "work": "Coursework projects",
+    "languages": "Site languages",
+    "present": "Current studies",
+    "back": "Back to top",
+    "unlock": "Achievement unlocked: Curious Explorer!",
+    "surprise": "Discover a surprise",
+    "close": "Close",
+    "hint": "Curiosity is a useful skill.",
+    "student": "KBTU student"
   },
   "kk": {
     "title": "Қуаныш Қожанбаев | Портфолио",
@@ -115,7 +127,19 @@ const translations = {
     "emailintro": "Оқу мәселелері бойынша университеттік электрондық пошта арқылы хабарласыңыз.",
     "privacy": "Құпиялық",
     "privacyd": "Бұл сайт формалар немесе аналитика арқылы жеке деректерді жинамайды. Браузерде тек таңдалған тіл сақталады. Хостинг провайдері сұраныстардың техникалық деректерін өңдеуі мүмкін. Пошта сілтемесі сіздің пошта қолданбаңызды ашады.",
-    "footer": "Студент портфолиосы · Бағдарламалық инженерия TSIS"
+    "footer": "Студент портфолиосы · Бағдарламалық инженерия TSIS",
+    "terminal": "Профиль терминалы",
+    "status": "IT салаларын зерттеу",
+    "courses": "Көрсетілген пәндер",
+    "work": "Оқу жобалары",
+    "languages": "Сайт тілдері",
+    "present": "Қазіргі оқу",
+    "back": "Жоғарыға оралу",
+    "unlock": "Жетістік ашылды: Ізденімпаз зерттеуші!",
+    "surprise": "Тосын сыйды ашу",
+    "close": "Жабу",
+    "hint": "Ізденімпаздық — пайдалы дағды.",
+    "student": "ҚБТУ студенті"
   },
   "ru": {
     "title": "Куаныш Кожанбаев | Портфолио",
@@ -174,6 +198,18 @@ const translations = {
     "emailintro": "По учебным вопросам обращайтесь на университетскую почту.",
     "privacy": "Конфиденциальность",
     "privacyd": "Сайт не собирает персональные данные через формы или аналитику. В браузере сохраняется только выбранный язык. Хостинг-провайдер может обрабатывать технические данные запросов. Почтовая ссылка открывает ваше почтовое приложение.",
-    "footer": "Портфолио студента · Программная инженерия TSIS"
+    "footer": "Портфолио студента · Программная инженерия TSIS",
+    "terminal": "Терминал профиля",
+    "status": "Изучаю направления IT",
+    "courses": "Предметы в списке",
+    "work": "Учебные проекты",
+    "languages": "Языки сайта",
+    "present": "Текущее обучение",
+    "back": "Наверх",
+    "unlock": "Достижение открыто: Любознательный исследователь!",
+    "surprise": "Открыть сюрприз",
+    "close": "Закрыть",
+    "hint": "Любознательность — полезный навык.",
+    "student": "Студент КБТУ"
   }
 };
